@@ -1,0 +1,53 @@
+.container{
+    display: flex;
+    justify-content: center;
+    max-width: 1680px;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+}
+.slider{
+
+}
+.about_project{
+
+}
+.tasks{
+
+}
+.special_promotion{
+
+}
+.prizes{
+
+}
+.answer_the_questions{
+
+}
+.footer{
+
+}
+.menu{
+
+}
+.about_person{
+    
+}
+.h4{
+
+font-family: 'Exo';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 150%;
+color: #280003;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+
+}
+.logo{
+    max-width: 194px;
+    
+}
